@@ -30,4 +30,8 @@ python3 main.py
 ```
 
 Practice test (17,600 vertices / 50,600 edges): ~0.13 s wall on this VM,
-all 7 public examples pass byte-exactly.
+all 7 public examples pass byte-exactly. Self-generated stress graphs at the
+rules' limits (50,000 vertices / 100,000 edges): ~0.29 s worst case — dense,
+long-chain, star, repeated-weight and disconnected shapes all pass, and a
+600-case differential test against an independent Prim reference agrees on
+every answer.
